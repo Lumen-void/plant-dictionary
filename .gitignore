@@ -1,0 +1,9 @@
+.DS_Store
+
+# Runtime uploads
+/uploads/*
+!/uploads/.gitkeep
+
+# Local/editor files
+/.idea/
+/.vscode/
